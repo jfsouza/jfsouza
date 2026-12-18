@@ -36,7 +36,7 @@ I'm currently expanding my technical skills in data analytics, automation, and p
 |---|---|
 | Data Analysis | Excel, SQL |
 | Programming | Python, PHP, VBA, Delphi |
-| Business Intelligence | Looker |
+| Business Intelligence | Looker, Power Bi |
 | ERP / WMS | SAP WMS |
 | Development | React, JavaScript |
 | Databases | PostgreSQL |
